@@ -1,0 +1,5 @@
+android/src/com/vukidev/catbt/AndroidBteManager.java
+android/src/com/vukidev/catbt/IBluetoothManager.java
+android/src/com/vukidev/catbt/MainActivity.java
+android/src/com/vukidev/catbt/PairedDeviceInfo.java
+android/src/com/vukidev/catbt/StaticVars.java
